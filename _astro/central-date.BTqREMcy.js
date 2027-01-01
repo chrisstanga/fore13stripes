@@ -1,0 +1,1 @@
+function e(e=new Date){return new Intl.DateTimeFormat(`en-CA`,{timeZone:`America/Chicago`}).format(e)}export{e as t};

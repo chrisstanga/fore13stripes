@@ -1,0 +1,1 @@
+import{t as e}from"./central-date.BTqREMcy.js";var t=e();for(let e of document.querySelectorAll(`.gallery-event[hidden]`))(e.dataset.date??``)<t&&(e.hidden=!1,document.querySelector(`.events-empty`).hidden=!0,location.hash===`#${e.id}`&&e.scrollIntoView());
